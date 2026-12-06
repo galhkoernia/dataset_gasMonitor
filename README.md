@@ -22,6 +22,7 @@ The project focuses on inspecting raw telemetry data, performing basic data clea
 ├── assets/
 │   ├── gas_monitor.csv
 │   └── gas_monitor_clean.csv
+└── README.md
 └── mq2_telemetry_analysis.ipynb
 ```
 
